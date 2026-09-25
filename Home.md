@@ -14,6 +14,7 @@ The same pages are in [TF-Minecraft/Docs](https://github.com/TF-Minecraft/Docs/b
 - [Weapons and ammunition](Weapons)
 - [Templates](Templates)
 - [Trains](Trains)
+- [Free pack](Free-pack)
 
 ## What you need
 
